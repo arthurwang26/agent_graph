@@ -1,0 +1,15 @@
+*.gguf
+__pycache__/
+*.pyc
+venv/
+.env
+outputs/
+chunks/
+.vscode/*.gguf
+__pycache__/
+*.pyc
+venv/
+.env
+outputs/
+chunks/
+.vscode/
